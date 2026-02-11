@@ -1,5 +1,4 @@
 TIME TACKING 
-C++ , SFML , SQLITE
 
 ## Requirements
 C++17
